@@ -1,6 +1,6 @@
 # Isaac Martins
 
-**Backend & Systems Engineer** · Electrical Engineer · Industrial Automation @ LG Electronics (Manaus, Brazil)
+**Software Engineer @ Sidia (Samsung R&D Institute)** · Backend & Systems · Electrical Engineer (Manaus, Brazil)
 
 I design and build backend services, system integrations, automation workflows, and production-oriented data/ML systems using **Python** and **Java**.
 
